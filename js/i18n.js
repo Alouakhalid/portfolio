@@ -6,12 +6,12 @@
 const I18N_TRANSLATIONS = {
   en: {
     nav_home: "Overview",
-    nav_models: "Hugging Face Models",
+    nav_models: "Models",
     nav_projects: "Projects",
-    nav_demos: "AI Playground",
-    nav_games: "Neural Arcade",
+    nav_demos: "Demos",
+    nav_games: "Games",
     nav_experience: "Experience",
-    nav_skills: "Skills & Certs",
+    nav_skills: "Skills",
     nav_contact: "Contact",
     nav_cv: "Resume PDF",
 

@@ -52,6 +52,7 @@ body.theme-amber {
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 96px;
   font-family: 'Outfit', sans-serif;
   background-color: var(--bg-deep);
   color: var(--text-main);
@@ -586,4 +587,10 @@ body {
   button, .btn-neon, .btn-neon-violet, .btn-neon-outline, .tab-pill {
     min-height: 38px;
   }
+}
+
+
+/* Keep section titles clear of the fixed HUD nav when jumping to anchors */
+section[id] {
+  scroll-margin-top: 96px;
 }

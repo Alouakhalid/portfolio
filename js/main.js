@@ -132,13 +132,35 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
 
         <div class="pt-3 border-t border-gray-800/80 flex items-center justify-between">
-          <a href="${m.url}" target="_blank" rel="noopener noreferrer" class="btn-neon text-xs py-1.5 px-3 w-full text-center">
-            VIEW ON HUGGING FACE →
-          </a>
+          ${m.private ? `
+            <span class="btn-neon-outline text-xs py-1.5 px-3 w-full text-center opacity-60 cursor-not-allowed">
+              PRIVATE • CASE STUDY ON REQUEST
+            </span>
+          ` : `
+            <a href="${m.url}" target="_blank" rel="noopener noreferrer" class="btn-neon text-xs py-1.5 px-3 w-full text-center">
+              VIEW ON HUGGING FACE →
+            </a>
+          `}
         </div>
       </div>
     `).join('');
   };
+
+  // Map each project's demoType to the real playground / arcade tab that demos it
+  const PROJECT_DEMO_TARGETS = {
+    roboarm: { section: 'demos-section', tab: 'demo-roboarm', group: '.demo-tab' },
+    spline:  { section: 'games-section', tab: 'game-robo-spline', group: '.game-tab' },
+    rlpong:  { section: 'games-section', tab: 'game-rl-pong', group: '.game-tab' },
+    vision:  { section: 'games-section', tab: 'game-vision-hunter', group: '.game-tab' }
+  };
+
+  // Activate the matching tab when a project LIVE DEMO link is clicked
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('.project-demo-link');
+    if (!link) return;
+    const tabBtn = document.querySelector(`${link.dataset.tabGroup}[data-target="${link.dataset.tabTarget}"]`);
+    if (tabBtn) setTimeout(() => tabBtn.click(), 60);
+  });
 
   // 9. Render GitHub Projects Grid with Category Filters
   const renderProjects = (filter = 'all') => {
@@ -175,8 +197,8 @@ document.addEventListener('DOMContentLoaded', () => {
           <a href="${p.github}" target="_blank" rel="noopener noreferrer" class="btn-neon-outline text-xs py-1.5 px-3 flex-1 text-center font-mono">
             GITHUB REPO
           </a>
-          ${p.demoType !== 'none' ? `
-            <a href="#demos-section" class="btn-neon text-xs py-1.5 px-3 flex-1 text-center font-mono">
+          ${p.demoType !== 'none' && PROJECT_DEMO_TARGETS[p.demoType] ? `
+            <a href="#${PROJECT_DEMO_TARGETS[p.demoType].section}" class="btn-neon text-xs py-1.5 px-3 flex-1 text-center font-mono project-demo-link" data-tab-target="${PROJECT_DEMO_TARGETS[p.demoType].tab}" data-tab-group="${PROJECT_DEMO_TARGETS[p.demoType].group}">
               LIVE DEMO
             </a>
           ` : ''}
@@ -339,7 +361,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
     if (e.key === 'Escape') {
       closeCmdPalette();
-      closeResumeModal();
     }
   });
 
@@ -379,30 +400,10 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // 16. Resume Modal System
-  const resumeModal = document.getElementById('resume-modal');
-  const resumeBtn = document.querySelectorAll('.open-resume-btn');
-  const resumeClose = document.getElementById('resume-close');
-
+  // 16. Resume: opened directly as a PDF (iframe embeds fail on iOS Safari)
   const openResumeModal = () => {
-    if (!resumeModal) return;
-    resumeModal.classList.add('open');
-    if (window.soundFX) window.soundFX.playLaser();
+    window.open('assets/cv.pdf', '_blank', 'noopener');
   };
-
-  const closeResumeModal = () => {
-    if (!resumeModal) return;
-    resumeModal.classList.remove('open');
-    if (window.soundFX) window.soundFX.playClick();
-  };
-
-  resumeBtn.forEach(btn => btn.addEventListener('click', openResumeModal));
-  if (resumeClose) resumeClose.addEventListener('click', closeResumeModal);
-  if (resumeModal) {
-    resumeModal.addEventListener('click', (e) => {
-      if (e.target === resumeModal) closeResumeModal();
-    });
-  }
 
   // 17. Mobile Navigation Drawer Controller
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');

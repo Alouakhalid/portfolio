@@ -14,9 +14,9 @@ const PORTFOLIO_DATA = {
     subtitle: "Specializing in NLP, Computer Vision, Transformers & Mechatronic Robotics",
     subtitle_ar: "متخصص في معالجة اللغات الطبيعية، الرؤية الحاسوبية، ونظم الروبوتات الميكاترونيكية",
     subtitle_ja: "NLP、コンピュータビジョン、トランスフォーマー、メカトロニクスロボティクス専門",
-    bio: "AI Engineer and Deep Learning Researcher with 4+ years of experience engineering production-grade intelligent systems. Proven expertise in multilingual NLP, OCR transformer architectures, computer vision, reinforcement learning, and modular robotic arm control at E-JUST.",
-    bio_ar: "مهندس ذكاء اصطناعي وباحث في التعلم العميق بخبرة تزيد عن 4 سنوات في تطوير أنظمة ذكية فائقة الدقة. خبرة متقدمة في معالجة اللغات الطبيعية، نماذج التعرف الضوئي على الحروف، الرؤية الحاسوبية، والتعلم المعزز وأنظمة التحكم في الأذرع الروبوتية في الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST).",
-    bio_ja: "実稼働環境向けの高精度AIシステム開発において4年以上の実績を持つAIエンジニア・深層学習研究者。多言語NLP、OCRトランスフォーマー、コンピュータビジョン、強化学習、エジプト・日本科学技術大学（E-JUST）でのロボットアーム制御システムを専門としています。",
+    bio: "AI Engineer and Deep Learning Researcher with 3+ years building production-grade intelligent systems. Proven expertise in multilingual NLP, OCR transformer architectures, computer vision, reinforcement learning, and modular robotic arm control at E-JUST.",
+    bio_ar: "مهندس ذكاء اصطناعي وباحث في التعلم العميق بخبرة تزيد عن 3 سنوات في تطوير أنظمة ذكية فائقة الدقة. خبرة متقدمة في معالجة اللغات الطبيعية، نماذج التعرف الضوئي على الحروف، الرؤية الحاسوبية، والتعلم المعزز وأنظمة التحكم في الأذرع الروبوتية في الجامعة المصرية اليابانية للعلوم والتكنولوجيا (E-JUST).",
+    bio_ja: "実稼働環境向けの高精度AIシステム開発において3年以上の実績を持つAIエンジニア・深層学習研究者。多言語NLP、OCRトランスフォーマー、コンピュータビジョン、強化学習、エジプト・日本科学技術大学（E-JUST）でのロボットアーム制御システムを専門としています。",
     email: "ali88883737@gmail.com",
     phone: "+201020456053",
     location: "Cairo, Egypt",
@@ -30,8 +30,8 @@ const PORTFOLIO_DATA = {
   },
 
   stats: [
-    { value: "4+", label: "Years Experience", label_ar: "سنوات خبرة", label_ja: "年の開発経験", icon: "briefcase" },
-    { value: "1,200+", label: "Hugging Face Downloads", label_ar: "تنزيلات Hugging Face", label_ja: "HFダウンロード数", icon: "download" },
+    { value: "3+", label: "Years Experience", label_ar: "سنوات خبرة", label_ja: "年の開発経験", icon: "briefcase" },
+    { value: "35.5K+", label: "Hugging Face Downloads", label_ar: "تنزيلات Hugging Face", label_ja: "HFダウンロード数", icon: "download" },
     { value: "61st", label: "ECPC Finalist (Top 10%)", label_ar: "نهائي مسابقة ECPC البرمجية", label_ja: "ECPC決勝 61位 (上位10%)", icon: "trophy" },
     { value: "+15%", label: "Robotic Precision Gain", label_ar: "دقة إضافية في التحكم بالروبوت", label_ja: "ロボット制御精度向上", icon: "cpu" }
   ],
@@ -43,13 +43,13 @@ const PORTFOLIO_DATA = {
       title: "LinguaFlow: Neural Machine Translation",
       title_ar: "LinguaFlow: ترجمة آلية عصبية متعددة اللغات",
       title_ja: "LinguaFlow: ニューラル機械翻訳モデル",
-      downloads: "318+",
+      downloads: "41",
       tags: ["NMT", "Seq2Seq", "Transformers", "Multilingual"],
       description: "State-of-the-art neural machine translation pipeline utilizing bidirectional transformer attention for high-fidelity English-Arabic-Japanese translation.",
       description_ar: "نظام ترجمة آلية عصبية متقدم يعتمد على بنية المحولات والانتباه المزدوج لترجمة فائقة الدقة بين الإنجليزية، العربية، واليابانية.",
       description_ja: "英語・アラビア語・日本語の双方向トランスフォーマーアテンションを活用した高精度ニューラル機械翻訳パイプライン。",
       url: "https://huggingface.co/Ali0044/LinguaFlow",
-      badge: "318+ Downloads",
+      badge: "41 Downloads",
       image: "assets/images/linguaflow.jpg"
     },
     {
@@ -58,13 +58,13 @@ const PORTFOLIO_DATA = {
       title: "Qalam-Net: Handwritten Arabic OCR",
       title_ar: "Qalam-Net: التعرف على الخط العربي اليدوي",
       title_ja: "Qalam-Net: アラビア語手書き文字OCR",
-      downloads: "253+",
+      downloads: "10",
       tags: ["Vision Transformer", "OCR", "PyTorch", "Arabic NLP"],
       description: "Pioneering deep visual recognition architecture fine-tuned for complex Arabic handwritten calligraphy and historical manuscripts.",
       description_ar: "نموذج رؤية عميق رائد مخصص للتعرف على الخطوط العربية اليدوية المعقدة والمخطوطات التاريخية بدقة متناهية.",
       description_ja: "複雑なアラビア語手書き書道や歴史的古文書の認識に特化した先進的な画像トランスフォーマーモデル。",
       url: "https://huggingface.co/Ali0044/Qalam-Net",
-      badge: "253+ Downloads",
+      badge: "10 Downloads",
       image: "assets/images/ocr.jpg"
     },
     {
@@ -73,13 +73,13 @@ const PORTFOLIO_DATA = {
       title: "Qalam-Net V2: Printed Arabic OCR SOTA",
       title_ar: "Qalam-Net V2: التعرف على النصوص المطبوعة SOTA",
       title_ja: "Qalam-Net V2: アラビア語活字印刷SOTA OCR",
-      downloads: "Active SOTA",
+      downloads: "35,510",
       tags: ["OCR", "CNN-ViT", "Arabic Text", "Production"],
       description: "State-of-the-art document digitizer engineered for multi-column Arabic printed documents, books, and governmental records.",
       description_ar: "أحدث نظام رقمنة للوثائق مصمم للمستندات العربية المطبوعة والكتب والسجلات الرسمية متعددة الأعمدة.",
       description_ja: "複数列組のアラビア語印刷文書、書籍、公的記録のために設計された最先端ドキュメントデジタル化モデル。",
       url: "https://huggingface.co/Ali0044/Qalam_Net_V2",
-      badge: "SOTA Architecture",
+      badge: "35.5K+ Downloads",
       image: "assets/images/ocr.jpg"
     },
     {
@@ -88,7 +88,7 @@ const PORTFOLIO_DATA = {
       title: "Qwen Medical AI Clinical Assistant",
       title_ar: "المساعد الطبي الذكي المدرب على بنية Qwen",
       title_ja: "Qwen医療AI臨床診断アシスタント",
-      downloads: "Specialized LLM",
+      downloads: "New",
       tags: ["LLM", "Medical AI", "Fine-Tuning", "LoRA/PEFT"],
       description: "Domain-adapted large language model fine-tuned on extensive clinical datasets for medical question answering and clinical diagnostic rationale.",
       description_ar: "نموذج لغوي ضخم متخصص تم تدريبه وضبطه بدقة على مجموعات بيانات إكلينيكية للإجابة الطبية والتشخيص التوجيهي.",
@@ -103,7 +103,8 @@ const PORTFOLIO_DATA = {
       title: "TrOCR 0.3B Document Text Recognizer",
       title_ar: "نموذج TrOCR 0.3B للتعرف على نصوص الوثائق",
       title_ja: "TrOCR 0.3B 文書テキスト認識モデル",
-      downloads: "Vision Transformer",
+      downloads: "Private",
+      private: true,
       tags: ["TrOCR", "HuggingFace", "0.3B Params", "Deep Learning"],
       description: "Fine-tuned 300M parameter Transformer-based OCR model combining visual encoder (DeiT/BEiT) and autoregressive language decoder.",
       description_ar: "نموذج محول بصري يحتوي على 300 مليون معامل يجمع بين التشفير البصري وفك التشفير اللغوي التلقائي لقراءة الوثائق.",
@@ -118,13 +119,14 @@ const PORTFOLIO_DATA = {
       title: "Multimodal Vision-Language Reasoning Pipeline",
       title_ar: "منظومة الاستدلال البصري اللغوي متعددة الوسائط",
       title_ja: "マルチモーダル視覚言語推論パイプライン",
-      downloads: "70+",
+      downloads: "Private",
+      private: true,
       tags: ["Multimodal", "Vision-Language", "VQA", "Deep Learning"],
       description: "Advanced multimodal pipeline combining visual feature embeddings with sequence models for visual QA and dense captioning.",
       description_ar: "منظومة ذكاء اصطناعي متعددة الوسائط تدمج بين التضمين البصري والنماذج التسلسلية لفهم وتفسير الصور المعقدة.",
       description_ja: "画像特徴量埋め込みとシーケンスモデルを統合し、画像に対する質疑応答（VQA）と詳細キャプション生成を実現。",
       url: "https://huggingface.co/Ali0044",
-      badge: "70+ Downloads",
+      badge: "Multimodal",
       image: "assets/images/linguaflow.jpg"
     }
   ],
@@ -217,7 +219,7 @@ const PORTFOLIO_DATA = {
       description_ja: "感情分類器と共感型応答生成を組み合わせ、人間に寄り添った自然なインタラクションを実現する対話エージェント。",
       tags: ["Transformers", "BERT", "Sentiment Analysis", "Hugging Face"],
       github: "https://github.com/Alouakhalid/Empathy-chatbot",
-      demoType: "chat",
+      demoType: "none",
       image: "assets/images/linguaflow.jpg"
     },
     {
@@ -263,17 +265,17 @@ const PORTFOLIO_DATA = {
       period_ja: "2023年1月 – 現在",
       badge: "Current",
       highlights: [
-        "Collaborated with data scientists to refine LLM training methodologies, increasing model accuracy by 15% over 6 months.",
+        "Collaborated with data scientists to refine LLM training methodologies, measurably improving model accuracy on production LLM workflows.",
         "Engineered and evaluated advanced transformer & RL model architectures across diverse technical workflows.",
         "Led interactive workshops on cutting-edge generative AI capabilities and RLHF best practice adoption."
       ],
       highlights_ar: [
-        "التعاون مع علماء البيانات لتحسين منهجيات تدريب النماذج اللغوية، مما رفع دقة النماذج بنسبة 15% خلال 6 أشهر.",
+        "التعاون مع علماء البيانات لتحسين منهجيات تدريب النماذج اللغوية، ورفع دقة النماذج بشكل ملموس في بيئات الإنتاج.",
         "هندسة وتقييم نماذج المحولات وبنى التعلم المعزز المتقدمة لمختلف خطوط العمل التقنية.",
         "قيادة ورش عمل تفاعلية حول أحدث قدرات الذكاء الاصطناعي التوليدي والتعلم المعزز بملاحظات البشر (RLHF)."
       ],
       highlights_ja: [
-        "データサイエンティストと協業しLLMの学習手法を改善、6ヶ月でモデル精度を15%向上。",
+        "データサイエンティストと協業しLLMの学習手法を改善、実運用ワークフローでモデル精度を向上。",
         "高度なトランスフォーマーおよび強化学習モデルの設計・評価を主導。",
         "生成AIの最新機能とRLHF（人間フィードバックによる強化学習）の導入に関するワークショップを主導。"
       ]
@@ -286,7 +288,7 @@ const PORTFOLIO_DATA = {
       period: "Jun 2021 – Present",
       period_ar: "يونيو 2021 – حتى الآن",
       period_ja: "2021年6月 – 現在",
-      badge: "Top Rated",
+      badge: "Freelance",
       highlights: [
         "Delivered end-to-end custom ML models tailored to client business needs, translating unstructured data into predictive decisions.",
         "Architected robust preprocessing pipelines handling noisy multimodal datasets, boosting baseline performance significantly.",

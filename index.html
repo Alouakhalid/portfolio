@@ -35,7 +35,7 @@
   </script>
 
   <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/lucide@0.545.0"></script>
 
   <!-- Custom Stylesheet -->
   <link rel="stylesheet" href="css/style.css">
@@ -66,14 +66,14 @@
         </a>
 
         <!-- Desktop Navigation Links -->
-        <nav class="hidden lg:flex items-center gap-5 text-xs font-mono">
+        <nav class="hidden lg:flex items-center gap-2.5 text-xs font-mono whitespace-nowrap">
           <a href="#overview" data-i18n="nav_home" class="text-gray-300 hover:text-cyan-400 transition-colors">Overview</a>
-          <a href="#models-section" data-i18n="nav_models" class="text-gray-300 hover:text-cyan-400 transition-colors">HF Models</a>
-          <a href="#demos-section" data-i18n="nav_demos" class="text-gray-300 hover:text-cyan-400 transition-colors">AI Playground</a>
-          <a href="#games-section" data-i18n="nav_games" class="text-gray-300 hover:text-cyan-400 transition-colors">Neural Arcade</a>
-          <a href="#terminal-section" class="text-gray-300 hover:text-cyan-400 transition-colors">CLI Terminal</a>
+          <a href="#models-section" data-i18n="nav_models" class="text-gray-300 hover:text-cyan-400 transition-colors">Models</a>
+          <a href="#demos-section" data-i18n="nav_demos" class="text-gray-300 hover:text-cyan-400 transition-colors">Demos</a>
+          <a href="#games-section" data-i18n="nav_games" class="text-gray-300 hover:text-cyan-400 transition-colors">Games</a>
+          <a href="#terminal-section" class="text-gray-300 hover:text-cyan-400 transition-colors">Terminal</a>
           <a href="#projects-section" data-i18n="nav_projects" class="text-gray-300 hover:text-cyan-400 transition-colors">Projects</a>
-          <a href="#experience-section" data-i18n="nav_experience" class="text-gray-300 hover:text-cyan-400 transition-colors">Timeline</a>
+          <a href="#experience-section" data-i18n="nav_experience" class="text-gray-300 hover:text-cyan-400 transition-colors">Experience</a>
           <a href="#skills-section" data-i18n="nav_skills" class="text-gray-300 hover:text-cyan-400 transition-colors">Skills</a>
         </nav>
 
@@ -81,16 +81,16 @@
         <div class="flex items-center gap-1.5 sm:gap-3">
           
           <!-- Real-Time Audio Spectrum Canvas -->
-          <canvas id="audio-spectrum-canvas" width="65" height="18" class="hidden sm:inline bg-gray-950/60 border border-gray-800 rounded px-1" title="Real-time Audio Spectrum"></canvas>
+          <canvas id="audio-spectrum-canvas" width="65" height="18" class="hidden xl:inline bg-gray-950/60 border border-gray-800 rounded px-1" title="Real-time Audio Spectrum"></canvas>
 
           <!-- Sound Toggle Button -->
-          <button id="sound-toggle-btn" class="flex items-center gap-1.5 px-2 py-1.5 rounded-lg bg-gray-900/80 border border-gray-700/60 hover:border-cyan-400 text-gray-300 transition-all text-xs" title="Toggle Sci-Fi Sound Effects">
+          <button id="sound-toggle-btn" class="hidden xl:flex items-center gap-1.5 px-2 py-1.5 rounded-lg bg-gray-900/80 border border-gray-700/60 hover:border-cyan-400 text-gray-300 transition-all text-xs" title="Toggle Sci-Fi Sound Effects">
             <i data-lucide="volume-x" class="w-4 h-4 text-gray-400"></i>
             <span class="hidden sm:inline font-mono">SFX</span>
           </button>
 
           <!-- Theme Palette Selector (Desktop) -->
-          <div class="relative hidden sm:flex items-center bg-gray-900/80 border border-gray-700/60 rounded-lg p-0.5" title="Switch Cyber Theme Palette">
+          <div class="relative hidden xl:flex items-center bg-gray-900/80 border border-gray-700/60 rounded-lg p-0.5" title="Switch Cyber Theme Palette">
             <select id="theme-select" class="bg-transparent text-xs font-mono text-cyan-300 px-2 py-1 rounded focus:outline-none cursor-pointer">
               <option value="cyan" class="bg-gray-900 text-white">⚡ Cyan</option>
               <option value="violet" class="bg-gray-900 text-white">🟣 Violet</option>
@@ -109,15 +109,15 @@
           </div>
 
           <!-- Command Palette Launcher -->
-          <button id="cmd-palette-btn" class="flex items-center gap-1 px-2 py-1.5 rounded-lg bg-cyan-950/40 border border-cyan-500/30 text-cyan-300 text-xs font-mono hover:bg-cyan-900/40 transition-colors" title="Command Palette (⌘K)">
+          <button id="cmd-palette-btn" class="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-lg bg-cyan-950/40 border border-cyan-500/30 text-cyan-300 text-xs font-mono hover:bg-cyan-900/40 transition-colors" title="Command Palette (⌘K)">
             <i data-lucide="terminal" class="w-4 h-4 md:hidden"></i>
             <span class="hidden md:inline">⌘K</span>
           </button>
 
           <!-- Resume PDF Button (Desktop & Tablet) -->
-          <button class="open-resume-btn btn-neon py-1 px-2.5 sm:px-3 text-xs hidden sm:inline-flex">
+          <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn-neon py-1 px-2.5 sm:px-3 text-xs hidden sm:inline-flex">
             <span data-i18n="nav_cv">CV PDF</span>
-          </button>
+          </a>
 
           <!-- Mobile Hamburger Menu Button (< lg) -->
           <button id="mobile-menu-btn" class="lg:hidden p-1.5 rounded-lg bg-gray-900/80 border border-cyan-500/40 text-cyan-300 hover:bg-cyan-950/50 transition-colors flex items-center justify-center" aria-label="Toggle Navigation Menu">
@@ -170,10 +170,10 @@
         </div>
 
         <!-- Download CV Button in Mobile Drawer -->
-        <button class="open-resume-btn btn-neon w-full py-2 text-xs">
+        <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn-neon w-full py-2 text-xs">
           <i data-lucide="file-text" class="w-4 h-4"></i>
           <span data-i18n="nav_cv">DOWNLOAD CV (PDF)</span>
-        </button>
+        </a>
 
         <div class="text-[10px] font-mono text-gray-500 text-center">
           ALI KHALID • AI ENGINEER v3.0
@@ -204,13 +204,13 @@
           <!-- Quick Social Links -->
           <div class="flex items-center gap-3 mt-4">
             <a href="https://github.com/Alouakhalid" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-gray-900 border border-gray-700 hover:border-cyan-400 text-gray-300 hover:text-cyan-400 transition-colors" title="GitHub Profile">
-              <i data-lucide="github" class="w-4 h-4"></i>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
             </a>
             <a href="https://huggingface.co/Ali0044" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-gray-900 border border-gray-700 hover:border-cyan-400 text-gray-300 hover:text-cyan-400 transition-colors" title="Hugging Face Models">
               <i data-lucide="box" class="w-4 h-4"></i>
             </a>
             <a href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank" rel="noopener noreferrer" class="p-2 rounded-lg bg-gray-900 border border-gray-700 hover:border-cyan-400 text-gray-300 hover:text-cyan-400 transition-colors" title="LinkedIn Profile">
-              <i data-lucide="linkedin" class="w-4 h-4"></i>
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg>
             </a>
             <a href="mailto:ali88883737@gmail.com" class="p-2 rounded-lg bg-gray-900 border border-gray-700 hover:border-cyan-400 text-gray-300 hover:text-cyan-400 transition-colors" title="Send Email">
               <i data-lucide="mail" class="w-4 h-4"></i>
@@ -237,7 +237,7 @@
           </div>
 
           <p id="hero-bio" class="text-sm sm:text-base text-gray-300 leading-relaxed max-w-2xl">
-            AI Engineer with 4+ years of experience engineering production-grade intelligent systems. Proven expertise in multilingual NLP, OCR transformer architectures, computer vision, reinforcement learning, and modular robotic arm control at E-JUST.
+            AI Engineer with 3+ years building production-grade intelligent systems. Proven expertise in multilingual NLP, OCR transformer architectures, computer vision, reinforcement learning, and modular robotic arm control at E-JUST.
           </p>
 
           <!-- Core Call to Actions -->
@@ -254,10 +254,10 @@
               <i data-lucide="terminal" class="w-4 h-4"></i>
               <span data-i18n="hero_try_demos">TRY AI PLAYGROUND</span>
             </a>
-            <button class="open-resume-btn btn-neon-outline text-xs sm:text-sm">
+            <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="btn-neon-outline text-xs sm:text-sm">
               <i data-lucide="file-text" class="w-4 h-4"></i>
               <span data-i18n="hero_view_cv">DOWNLOAD CV</span>
-            </button>
+            </a>
           </div>
 
           <!-- Quick Terminal Hint -->
@@ -280,22 +280,22 @@
       <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4">
         
         <div class="cyber-card p-4 text-center hud-bracket">
-          <div class="text-3xl font-extrabold font-mono text-cyan-400 text-glow-cyan">4+</div>
+          <div class="text-3xl font-extrabold font-mono text-cyan-400 text-glow-cyan" dir="ltr">3+</div>
           <div class="text-xs text-gray-400 mt-1 font-mono" data-i18n="stats_exp">Years Experience</div>
         </div>
 
         <div class="cyber-card p-4 text-center hud-bracket">
-          <div class="text-3xl font-extrabold font-mono text-purple-400 text-glow-violet">1,200+</div>
+          <div class="text-3xl font-extrabold font-mono text-purple-400 text-glow-violet" dir="ltr">35.5K+</div>
           <div class="text-xs text-gray-400 mt-1 font-mono" data-i18n="stats_downloads">HF Model Downloads</div>
         </div>
 
         <div class="cyber-card p-4 text-center hud-bracket">
-          <div class="text-3xl font-extrabold font-mono text-emerald-400">61st</div>
+          <div class="text-3xl font-extrabold font-mono text-emerald-400" dir="ltr">61st</div>
           <div class="text-xs text-gray-400 mt-1 font-mono" data-i18n="stats_ecpc">ECPC Finalist (Top 10%)</div>
         </div>
 
         <div class="cyber-card p-4 text-center hud-bracket">
-          <div class="text-3xl font-extrabold font-mono text-amber-400">+15%</div>
+          <div class="text-3xl font-extrabold font-mono text-amber-400" dir="ltr">+15%</div>
           <div class="text-xs text-gray-400 mt-1 font-mono" data-i18n="stats_precision">Robotic Precision Gain</div>
         </div>
 
@@ -511,7 +511,7 @@
             </div>
 
             <div class="flex justify-between items-center">
-              <span class="text-[11px] font-mono text-gray-400">HuggingFace Model: Ali0044/LinguaFlow (318+ downloads)</span>
+              <span class="text-[11px] font-mono text-gray-400">HuggingFace Model: Ali0044/LinguaFlow (41 downloads)</span>
               <button id="nmt-translate-btn" class="btn-neon text-xs">
                 RUN NMT INFERENCE
               </button>
@@ -1157,13 +1157,13 @@
 
         <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
           <a href="https://github.com/Alouakhalid" target="_blank" rel="noopener noreferrer" class="btn-neon text-xs">
-            <i data-lucide="github" class="w-4 h-4"></i> GITHUB
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.75 2.69 1.25 3.34.95.1-.74.4-1.25.72-1.53-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.35.77 1.05.77 2.12v3.14c0 .3.21.67.8.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg> GITHUB
           </a>
           <a href="https://huggingface.co/Ali0044" target="_blank" rel="noopener noreferrer" class="btn-neon-violet text-xs">
             <i data-lucide="box" class="w-4 h-4"></i> HUGGING FACE
           </a>
           <a href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank" rel="noopener noreferrer" class="btn-neon-outline text-xs">
-            <i data-lucide="linkedin" class="w-4 h-4"></i> LINKEDIN
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.55V9h3.57v11.45z"/></svg> LINKEDIN
           </a>
         </div>
 
@@ -1182,7 +1182,7 @@
           <a href="https://github.com/Alouakhalid" target="_blank" class="hover:text-cyan-400 transition-colors">GitHub</a>
           <a href="https://huggingface.co/Ali0044" target="_blank" class="hover:text-cyan-400 transition-colors">Hugging Face</a>
           <a href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank" class="hover:text-cyan-400 transition-colors">LinkedIn</a>
-          <button class="open-resume-btn hover:text-cyan-400 transition-colors">Resume PDF</button>
+          <a href="assets/cv.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition-colors">Resume PDF</a>
         </div>
       </div>
     </footer>
@@ -1240,32 +1240,6 @@
           <span class="flex items-center gap-2"><i data-lucide="volume-2" class="w-4 h-4 text-cyan-400"></i> Toggle Web Audio Sound FX</span>
           <span class="text-[10px] text-gray-500">T S</span>
         </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ========================================================================
-       RESUME PDF PREVIEW MODAL
-       ======================================================================== -->
-  <div id="resume-modal">
-    <div class="cyber-card p-6 w-full max-w-4xl max-h-[90vh] flex flex-col bg-gray-950/95 border border-cyan-500/40 shadow-[0_0_50px_rgba(0,242,254,0.25)]">
-      
-      <div class="flex items-center justify-between pb-3 border-b border-gray-800">
-        <div class="flex items-center gap-2 text-xs font-mono text-cyan-400">
-          <i data-lucide="file-text" class="w-4 h-4"></i>
-          <span>ALI KHALID :: OFFICIAL CURRICULUM VITAE</span>
-        </div>
-        <div class="flex items-center gap-3">
-          <a href="assets/cv.pdf" download="Ali_Khalid_CV.pdf" class="btn-neon text-xs py-1 px-3">
-            <i data-lucide="download" class="w-3.5 h-3.5"></i> DOWNLOAD PDF
-          </a>
-          <button id="resume-close" class="text-gray-400 hover:text-white text-xs font-mono">[CLOSE]</button>
-        </div>
-      </div>
-
-      <div class="flex-1 mt-4 rounded-lg overflow-hidden border border-gray-800 min-h-[550px]">
-        <iframe src="assets/cv.pdf" class="w-full h-full min-h-[550px] border-none" title="Ali Khalid CV"></iframe>
       </div>
 
     </div>

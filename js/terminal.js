@@ -107,7 +107,7 @@ class CyberTerminal {
 • Location: Cairo, Egypt
 • Education: B.Sc. in Mechatronics Engineering, Egypt-Japan University of Science & Technology (E-JUST)
 • Specialization: Multilingual NLP, Arabic OCR Transformers, Computer Vision, Reinforcement Learning, Robotic Manipulator Control.
-• Accomplishments: ECPC Finalist (61st out of 600+ teams), 1,200+ Hugging Face Model Downloads.
+• Accomplishments: ECPC Finalist (61st out of 600+ teams), 35.5K+ Hugging Face Model Downloads.
 `);
         break;
 
@@ -117,12 +117,12 @@ class CyberTerminal {
 ┌─────────────────────────────┬─────────────────┬──────────────┬───────────────┐
 │ <span class="text-white font-bold">Model Name</span>                  │ <span class="text-white font-bold">Architecture</span>    │ <span class="text-white font-bold">Downloads</span>    │ <span class="text-white font-bold">Domain</span>          │
 ├─────────────────────────────┼─────────────────┼──────────────┼───────────────┤
-│ Ali0044/LinguaFlow          │ Transformer NMT │ 318+         │ EN/AR/JA NMT  │
-│ Ali0044/Qalam-Net           │ ViT Handwritten │ 253+         │ Arabic OCR    │
-│ Ali0044/Qalam_Net_V2        │ CNN-ViT Hybrid  │ SOTA         │ Printed OCR   │
+│ Ali0044/LinguaFlow          │ Transformer NMT │ 41           │ EN/AR/JA NMT  │
+│ Ali0044/Qalam-Net           │ ViT Handwritten │ 10           │ Arabic OCR    │
+│ Ali0044/Qalam_Net_V2        │ CNN-ViT Hybrid  │ 35,510       │ Printed OCR   │
 │ Ali0044/qwen-medical-chatbot│ Qwen LoRA LLM   │ Specialized  │ Medical QA    │
-│ TrOCR 0.3B                  │ Vision-Language │ 300M Params  │ Document OCR  │
-│ Image-Text-to-Text          │ Multimodal VQA  │ 70+          │ Vision-Lang   │
+│ TrOCR 0.3B                  │ Vision-Language │ Private      │ Document OCR  │
+│ Image-Text-to-Text          │ Multimodal VQA  │ Private      │ Vision-Lang   │
 └─────────────────────────────┴─────────────────┴──────────────┴───────────────┘
 `);
         break;
@@ -154,7 +154,7 @@ class CyberTerminal {
         this.print(`
 <span class="text-cyan-300 font-bold">CAREER HISTORY:</span>
 • <span class="text-white font-bold">Outlier AI</span> (Jan 2023 – Present): AI Engineer & Machine Learning Specialist
-• <span class="text-white font-bold">Upwork</span> (Jun 2021 – Present): Data Scientist & ML Consultant (Top Rated)
+• <span class="text-white font-bold">Upwork</span> (Jun 2021 – Present): Data Scientist & ML Consultant (Freelance)
 • <span class="text-white font-bold">NTI</span> (Aug 2025): NLP Engineer Intern [Assessment Score: 97.8%]
 • <span class="text-white font-bold">NAID</span> (Jul 2025 – Sep 2025): Computer Vision Engineer Intern
 • <span class="text-white font-bold">ITI</span> (Aug 2025): AI Engineer Intern
