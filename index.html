@@ -6,15 +6,21 @@
 <div class="sw"><a href="?theme=neon" id="t1">NEON</a><a href="?theme=web" id="t2">WEB</a></div>
 <div class="stage"><div><div class="brand">AI ENGINEER · ROBOTICS · CAIRO</div><div class="jag title" id="name"></div>
 <ul class="menu" id="menu"></ul><div class="hint">HOVER OR PRESS ↑ ↓ · ESC = HOME</div></div><section class="panel in" id="panel"></section></div>
+<div class="bubble" id="bubble"></div>
+<svg class="cweb" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.2" opacity=".55"><path d="M0 0L200 0M0 0L190 70M0 0L150 150M0 0L70 190M0 0L0 200"/><path d="M40 0Q38 38 0 40M80 0Q72 72 0 80M120 0Q104 104 0 120M160 0Q136 136 0 160"/></g></svg>
+<div class="spd" aria-hidden="true"><i></i><svg viewBox="0 0 40 40"><g stroke="#05050f" stroke-width="2.2" fill="none" stroke-linecap="round"><path d="M20 20L4 8M20 20L2 18M20 20L3 30M20 20L8 38M20 20L36 8M20 20L38 18M20 20L37 30M20 20L32 38"/></g><ellipse cx="20" cy="24" rx="8" ry="10" fill="#e11d2e"/><circle cx="20" cy="12" r="6" fill="#05050f"/><circle cx="17.5" cy="11" r="1.6" fill="#fff"/><circle cx="22.5" cy="11" r="1.6" fill="#fff"/></svg></div>
+<div class="tourbar" id="tb"><button id="tgo">▶ TOUR</button><button id="tskip" hidden>SKIP ▶▶</button><button id="thero">ROBOT</button><button id="tmenu" hidden>NORMAL MENU</button></div>
 <div class="band"><span id="mq"></span></div>
 <div class="hud"><span><kbd>↑</kbd><kbd>↓</kbd>SELECT</span><span><kbd>ENTER</kbd>OPEN</span><span class="sp"></span><a href="assets/cv.pdf" target="_blank">CV</a><a href="https://github.com/Alouakhalid" target="_blank">GITHUB</a><a href="https://huggingface.co/Ali0044" target="_blank">HUGGING FACE</a><a href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank">LINKEDIN</a></div>
+<script>(function(){var t;addEventListener('scroll',function(){document.body.classList.add('scrolling');clearTimeout(t);t=setTimeout(function(){document.body.classList.remove('scrolling')},700)},{passive:true})})()</script>
 <script type="module">
-import {createScene} from './scene.js';
+import {createScene} from './scene.js';import {mountHeroes} from './hero2d.js';
 const q=new URLSearchParams(location.search),theme=q.get('theme')==='neon'?'neon':'web';
 document.body.classList.add(theme);document.getElementById(theme==='web'?'t2':'t1').classList.add('on');
 const S=createScene(document.getElementById('bg'),innerWidth,innerHeight,Math.min(devicePixelRatio,2),theme);
 let seed=3;const R=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
 const jag=(t,cls='')=>t.split('').map(c=>c===' '?'<span class="gap"></span>':`<span style="--r:${(R()*6-3).toFixed(1)}deg;--y:${(R()*6-3).toFixed(0)}px">${c}</span>`).join('');
+if(!/hero=robot/.test(location.search))mountHeroes(S);
 document.getElementById('name').innerHTML='<div class="w">'+jag('ALI')+'</div><div class="w">'+jag('KHALID')+'</div>';
 document.getElementById('mq').textContent=('ARABIC OCR ✦ AI AGENTS ✦ COMPUTER VISION ✦ ROBOTICS ✦ ').repeat(8);
 const bars=[['Python / PyTorch',92],['Computer Vision',88],['Arabic NLP / OCR',90],['AI Agents (LangChain, CrewAI)',85],['Robotics / Control',78]];
@@ -26,18 +32,62 @@ projects:`<h2>Projects</h2><div class="cards">
 <div class="pc" style="--r:1deg"><em>02 · AGENTS</em><h3>AegisTrace</h3><p>Seven agents that analyse code for security issues, with a 3D WebGL UI.</p><div class="chips"><i>Groq</i><i>WebGL</i></div><a href="https://github.com/Alouakhalid/AegisTrace" target="_blank">VIEW REPO</a></div>
 <div class="pc" style="--r:1deg"><em>03 · CRISIS</em><h3>AidMesh</h3><p>AI crew for flood response: verify, triage, dispatch, alert. Arabic and English.</p><div class="chips"><i>CrewAI</i><i>LangChain</i></div><a href="https://aidmesh-production.up.railway.app/" target="_blank">LIVE DEMO</a></div>
 <div class="pc" style="--r:-1deg"><em>04 · ROBOTICS</em><h3>Robot Path Planning</h3><p>Cubic spline trajectories for a robot.</p><div class="chips"><i>Python</i><i>Splines</i></div><a href="https://github.com/Alouakhalid/cubic-spline-path-of-robot-" target="_blank">VIEW REPO</a></div></div>`,
+wins:`<h2>Achievements</h2><div class="cards"><div class="pc" style="--r:-1deg"><em>FINALIST</em><h3>PromptWars x AI Vibeathon 2026</h3><p>Shortlisted for the offline round, the Grand Finale on Nov 28 in Noida.</p></div><div class="pc" style="--r:1deg"><em>HACK2SKILL</em><h3>AidMesh</h3><p>Scored 95.92 / 100 on the AI evaluation, rank #41 of 2002 at last check.</p></div><div class="pc" style="--r:-1deg"><em>EXPERIENCE</em><h3>Computer Vision Intern</h3><p>NAID, Jul to Sep 2025. Also NLP at NTI and training at ITI.</p></div></div>`,
 contact:`<h2>Contact</h2><p>Open to <b>AI, ML, computer vision and robotics</b> roles, internships and freelance. Let's build something.</p><div class="row"><a class="lnk" href="assets/cv.pdf" target="_blank">DOWNLOAD CV</a><a class="lnk" href="mailto:ali88883737@gmail.com">EMAIL</a><a class="lnk" href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank">LINKEDIN</a><a class="lnk" href="https://github.com/Alouakhalid" target="_blank">GITHUB</a><a class="lnk" href="https://huggingface.co/Ali0044" target="_blank">HUGGING FACE</a></div>`};
-const items=[['about','About'],['skills','Skills'],['projects','Projects'],['contact','Contact']];
+const items=[['about','About'],['skills','Skills'],['projects','Projects'],['wins','Wins'],['contact','Contact']];
 let cur=-1;const menu=document.getElementById('menu'),panel=document.getElementById('panel');
-function open(i){cur=i;document.body.classList.remove('home');[...menu.children].forEach((l,j)=>l.classList.toggle('on',j===i));panel.classList.remove('in');void panel.offsetWidth;panel.innerHTML=P[items[i][0]];panel.classList.add('in');
- setTimeout(()=>panel.querySelectorAll('u').forEach(u=>u.style.width=u.dataset.w+'%'),60);S.st.burst=1;setTimeout(()=>S.st.burst=0,250);window.__cur=i}
-items.forEach((it,i)=>{const li=document.createElement('li');li.innerHTML=it[1]+`<small>0${i+1}</small>`;li.onclick=()=>open(i);li.onmouseenter=()=>{if(cur!==i)open(i)};menu.appendChild(li)});
-addEventListener('keydown',e=>{if(e.key==='Escape'){cur=-1;[...menu.children].forEach(l=>l.classList.remove('on'));document.body.classList.add('home');panel.innerHTML='';}if(e.key==='ArrowDown'||e.key==='s')open((cur+1)%4);if(e.key==='ArrowUp'||e.key==='w')open((cur+3)%4)});
-window.__open=open;document.body.classList.add('home');panel.innerHTML='';panel.classList.remove('in');
+const LINES={about:["Ali: final-year Mechatronics, builds AI that reads Arabic!","Want the short version? Open About."],skills:["Python, vision, agents. Pick a bar!","Skills: the stuff I help Ali with."],projects:["Four things Ali built. Try Qalam-Net!","Projects! My favourite is AegisTrace."],wins:["Finalist! Ali made the PromptWars shortlist."],contact:["Say hi to Ali. I won't bite. Much.","Hiring? Ali is open to AI and robotics roles!"]};
+const JOKES=["Beep boop. I run on coffee and GPUs.","Why did the robot go to school? To improve its neural networks!","I'm 100% original art. 0% copyright.","Ouch! Careful, I'm hand-built from triangles.","Do a barrel roll? Already did.","Ali wrote me in Three.js. Be nice to him.","404: personality not found. Just kidding!"];
+let bubbleT=null,idleAt=performance.now(),clicks=0,hoverI=-1;
+const bub=document.getElementById('bubble');
+function say(txt,dur=3800){if(window.__T!==undefined){bub.textContent=txt;bub.style.opacity=1;S.talk(true);window.__hideAt=window.__T+dur/1000;window.__talkOff=window.__T+1.3;return}clearTimeout(bubbleT);bub.textContent='';bub.style.opacity=1;let i=0;S.talk(true);const tick=()=>{bub.textContent=txt.slice(0,++i);if(i<txt.length)bubbleT=setTimeout(tick,22);else{S.talk(false);bubbleT=setTimeout(()=>bub.style.opacity=0,dur)}};tick();idleAt=performance.now()}
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function open(i,quiet){cur=i;document.body.classList.remove('home');[...menu.children].forEach((l,j)=>l.classList.toggle('on',j===i));panel.classList.remove('in');void panel.offsetWidth;panel.innerHTML=P[items[i][0]];panel.classList.add('in');
+ setTimeout(()=>panel.querySelectorAll('u').forEach(u=>u.style.width=u.dataset.w+'%'),60);S.nudge();window.__cur=i;
+ if(!quiet){S.mood('wow',1.1);S.point(i);setTimeout(()=>{if(hoverI<0)S.point(-1)},2200);say(pick(LINES[items[i][0]]))}}
+function goHome(){cur=-1;[...menu.children].forEach(l=>l.classList.remove('on'));document.body.classList.add('home');panel.innerHTML='';S.point(-1);S.mood('hi',2.5);say("Back to the title screen! Pick something.")}
+items.forEach((it,i)=>{const li=document.createElement('li');li.innerHTML=it[1]+`<small>0${i+1}</small>`;li.onclick=()=>{hoverI=-1;open(i)};
+ li.onmouseenter=()=>{hoverI=i;S.point(i);S.mood('happy',1.5);if(cur!==i)say(pick(LINES[it[0]]),2500)};li.onmouseleave=()=>{hoverI=-1;S.point(-1)};menu.appendChild(li)});
+panel.addEventListener('scroll',()=>{S.mood('wow',.7);S.nudge();idleAt=performance.now()},{passive:true});
+document.querySelectorAll('.sw a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();S.jump();S.mood('wink',1.6);say("Costume change!",1200);setTimeout(()=>location.href=a.href,900)}));
+function robotClick(){clicks++;S.jump();S.confetti();if(clicks%3===0){S.tingle();say("Tingle tingle! My spider-sense is buzzing!",2600)}else if(clicks%5===0){S.mood('wow',2);say("Stop! I'm getting dizzy!")}else{S.mood(clicks%2?'love':'happy',2);say(pick(JOKES))}}
+addEventListener('pointerdown',e=>{if(e.target.closest('.menu,.panel,.hud,.sw,.band'))return;const nx=e.clientX/innerWidth*2-1,ny=-(e.clientY/innerHeight*2-1);if(S.hit(nx,ny))robotClick();else{S.nudge();idleAt=performance.now()}});
+addEventListener('keydown',e=>{idleAt=performance.now();if(e.key==='Escape')goHome();if(e.key==='ArrowDown'||e.key==='s')open((cur+1)%5);if(e.key==='ArrowUp'||e.key==='w')open((cur+4)%5)});
+window.__open=open;window.__S=S;window.__say=say;window.__home=goHome;window.__LI=()=>[...menu.children];window.__click=robotClick;document.body.classList.add('home');panel.innerHTML='';panel.classList.remove('in');
+
+const TL=[];let tourOn=false,tourI=0,tourAt=0;
+const STEPS=[
+ {i:-1,l:["Welcome! I'm Ali's web-slinger. Hang on, I'll swing you through his world!"],d:4.5},
+ {i:0,l:["About: final-year Mechatronics at E-JUST, building AI that reads Arabic."],d:4.5},
+ {i:1,l:["Skills: Python, vision, Arabic OCR and AI agents."],d:4},
+ {i:2,l:["Projects! First, Qalam-Net V2: Arabic OCR.","AegisTrace: seven agents hunting security bugs.","AidMesh: an AI crew for flood response.","And Robot Path Planning with cubic splines."],d:3.2,card:true},
+ {i:3,l:["Achievements: shortlisted for the PromptWars x AI Vibeathon finale!","AidMesh also scored 95.92 on Hack2skill."],d:3.6},
+ {i:4,l:["Contact: Ali is open to AI and robotics roles. Say hi!"],d:4.5}];
+function tourStep(){const st=STEPS[tourI];if(!st){tourStop(true);return}
+ S.swing();S.setLead(tourI%2);if(st.i<0)goHome();else open(st.i,true);S.mood('happy',2);
+ let k=0;const sub=()=>{if(!tourOn)return;say(st.l[k],st.d*1000);if(st.card){document.querySelectorAll('.pc').forEach((c,j)=>c.classList.toggle('hl',j===k));S.point(-1)}k++;if(k<st.l.length)TL.push({at:tourNow()+st.d,fn:sub})};
+ TL.push({at:tourNow()+.9,fn:sub});tourAt=tourNow()+.9+st.d*st.l.length+.4;}
+const tourNow=()=>window.__T??(performance.now()/1000);
+function tourStart(){tourOn=true;tourI=0;TL.length=0;document.body.classList.add('touring');tgo.hidden=true;tskip.hidden=false;tmenu.hidden=false;tourStep()}
+function tourStop(done){tourOn=false;TL.length=0;document.body.classList.remove('touring');tgo.hidden=false;tskip.hidden=true;tmenu.hidden=true;document.querySelectorAll('.pc').forEach(c=>c.classList.remove('hl'));if(done){goHome();say("Tour done! Use the menu any time, or hit TOUR to replay.",4500)}}
+function tourTick(){if(!tourOn)return;const n=tourNow();for(let j=TL.length-1;j>=0;j--)if(TL[j].at<=n){const f=TL.splice(j,1)[0];f.fn()}if(tourOn&&n>=tourAt){tourI++;tourStep()}}
+thero.textContent='ROBOT';thero.onclick=()=>{location.href=location.pathname+(/hero=robot/.test(location.search)?'':'?hero=robot')};if(/hero=robot/.test(location.search))thero.textContent='HEROES';tgo.onclick=tourStart;tskip.onclick=()=>{TL.length=0;tourI++;tourStep()};tmenu.onclick=()=>{tourStop(false);goHome();say("Normal menu is yours!",2500)};
+window.__tour=tourStart;
 const m=()=>innerWidth<800;
 addEventListener('resize',()=>S.resize(innerWidth,innerHeight));
 addEventListener('mousemove',e=>{S.st.mx=e.clientX/innerWidth-.5;S.st.my=e.clientY/innerHeight-.5});
 const t0=performance.now();
-(function loop(){const home=cur<0;const tx=m()?0:(home?3.0:-1.4),ts=m()?(home?.55:.35):(home?1.35:.7);S.st.xoff+=(tx-S.st.xoff)*.08;S.st.scale+=(ts-S.st.scale)*.08;S.st.yoff+=((m()&&home?-1.5:0)-S.st.yoff)*.08;S.update(window.__T??(performance.now()-t0)/1000);requestAnimationFrame(loop)})();
+(function loop(){const home=cur<0;const mo=m();
+ const tx=mo?(home?0:1.0):(home?3.0:-1.3),ts=mo?(home?.55:.3):(home?1.35:.55),ty=mo?(home?-1.5:2.7):0;
+ S.st.xoff+=(tx-S.st.xoff)*.08;S.st.scale+=(ts-S.st.scale)*.08;S.st.yoff+=(ty-S.st.yoff)*.08;
+ const tt=window.__T??(performance.now()-t0)/1000;S.update(tt);tourTick();if(window.__hideAt&&tt>window.__hideAt){bub.style.opacity=0;window.__hideAt=0}if(window.__talkOff&&tt>window.__talkOff){S.talk(false);window.__talkOff=0}
+ const hs=S.headScreen(),bw=bub.offsetWidth,bh=bub.offsetHeight;let bx,by;
+ if(mo){bx=Math.min(innerWidth-bw-8,Math.max(8,hs.x*innerWidth-bw/2));by=home?Math.max(8,hs.y*innerHeight-bh-90):hs.y*innerHeight+50}
+ else if(!home){bx=Math.max(innerWidth*.27,hs.x*innerWidth-bw/2);by=Math.max(8,hs.y*innerHeight-bh-14)}
+ else{bx=Math.max(8,hs.x*innerWidth-bw-70);by=Math.max(8,hs.y*innerHeight-bh-20)}
+ bub.style.left=bx+'px';bub.style.top=by+'px';
+ if(!window.__T&&!tourOn&&tt>2.8&&!window.__greeted){window.__greeted=1;S.mood('hi',3);say("Hi! I'm your friendly web-slinger. Hover the menu or click me!",4500)}
+ if(!window.__T&&cur<0&&!tourOn&&performance.now()-idleAt>10000){idleAt=performance.now();if(Math.random()<.4){S.tingle();say("Tingle! Something is near... oh, it's you.",3000)}else{S.mood('wink',1.5);say(pick(["Psst. Click me!","Hover a menu item. I'll point!","Try the Tour button!"]),3000)}}
+ requestAnimationFrame(loop)})();
 setTimeout(()=>document.getElementById('intro').classList.add('off'),800);
 </script></body></html>
