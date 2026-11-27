@@ -5,7 +5,7 @@
 <canvas id="bg"></canvas><div class="rays"></div><div class="dots"></div><div id="intro">BOOTING...</div>
 <div class="sw"><a href="?theme=neon" id="t1">NEON</a><a href="?theme=web" id="t2">WEB</a></div>
 <div class="stage"><div><div class="brand">AI ENGINEER · ROBOTICS · CAIRO</div><div class="jag title" id="name"></div>
-<ul class="menu" id="menu"></ul></div><section class="panel in" id="panel"></section></div>
+<ul class="menu" id="menu"></ul><div class="hint">HOVER OR PRESS ↑ ↓ · ESC = HOME</div></div><section class="panel in" id="panel"></section></div>
 <div class="band"><span id="mq"></span></div>
 <div class="hud"><span><kbd>↑</kbd><kbd>↓</kbd>SELECT</span><span><kbd>ENTER</kbd>OPEN</span><span class="sp"></span><a href="assets/cv.pdf" target="_blank">CV</a><a href="https://github.com/Alouakhalid" target="_blank">GITHUB</a><a href="https://huggingface.co/Ali0044" target="_blank">HUGGING FACE</a><a href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank">LINKEDIN</a></div>
 <script type="module">
@@ -28,16 +28,16 @@ projects:`<h2>Projects</h2><div class="cards">
 <div class="pc" style="--r:-1deg"><em>04 · ROBOTICS</em><h3>Robot Path Planning</h3><p>Cubic spline trajectories for a robot.</p><div class="chips"><i>Python</i><i>Splines</i></div><a href="https://github.com/Alouakhalid/cubic-spline-path-of-robot-" target="_blank">VIEW REPO</a></div></div>`,
 contact:`<h2>Contact</h2><p>Open to <b>AI, ML, computer vision and robotics</b> roles, internships and freelance. Let's build something.</p><div class="row"><a class="lnk" href="assets/cv.pdf" target="_blank">DOWNLOAD CV</a><a class="lnk" href="mailto:ali88883737@gmail.com">EMAIL</a><a class="lnk" href="https://www.linkedin.com/in/ali-khalid-ali-khalid-85468225b/" target="_blank">LINKEDIN</a><a class="lnk" href="https://github.com/Alouakhalid" target="_blank">GITHUB</a><a class="lnk" href="https://huggingface.co/Ali0044" target="_blank">HUGGING FACE</a></div>`};
 const items=[['about','About'],['skills','Skills'],['projects','Projects'],['contact','Contact']];
-let cur=0;const menu=document.getElementById('menu'),panel=document.getElementById('panel');
-function open(i){cur=i;[...menu.children].forEach((l,j)=>l.classList.toggle('on',j===i));panel.classList.remove('in');void panel.offsetWidth;panel.innerHTML=P[items[i][0]];panel.classList.add('in');
+let cur=-1;const menu=document.getElementById('menu'),panel=document.getElementById('panel');
+function open(i){cur=i;document.body.classList.remove('home');[...menu.children].forEach((l,j)=>l.classList.toggle('on',j===i));panel.classList.remove('in');void panel.offsetWidth;panel.innerHTML=P[items[i][0]];panel.classList.add('in');
  setTimeout(()=>panel.querySelectorAll('u').forEach(u=>u.style.width=u.dataset.w+'%'),60);S.st.burst=1;setTimeout(()=>S.st.burst=0,250);window.__cur=i}
 items.forEach((it,i)=>{const li=document.createElement('li');li.innerHTML=it[1]+`<small>0${i+1}</small>`;li.onclick=()=>open(i);li.onmouseenter=()=>{if(cur!==i)open(i)};menu.appendChild(li)});
-addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='s')open((cur+1)%4);if(e.key==='ArrowUp'||e.key==='w')open((cur+3)%4)});
-open(0);window.__open=open;
+addEventListener('keydown',e=>{if(e.key==='Escape'){cur=-1;[...menu.children].forEach(l=>l.classList.remove('on'));document.body.classList.add('home');panel.innerHTML='';}if(e.key==='ArrowDown'||e.key==='s')open((cur+1)%4);if(e.key==='ArrowUp'||e.key==='w')open((cur+3)%4)});
+window.__open=open;document.body.classList.add('home');panel.innerHTML='';panel.classList.remove('in');
 const m=()=>innerWidth<800;
 addEventListener('resize',()=>S.resize(innerWidth,innerHeight));
 addEventListener('mousemove',e=>{S.st.mx=e.clientX/innerWidth-.5;S.st.my=e.clientY/innerHeight-.5});
 const t0=performance.now();
-(function loop(){S.st.xoff=m()?0:-2.2;S.st.scale=m()?.5:.9;S.update(window.__T??(performance.now()-t0)/1000);requestAnimationFrame(loop)})();
+(function loop(){const home=cur<0;const tx=m()?0:(home?3.0:-1.4),ts=m()?(home?.55:.35):(home?1.35:.7);S.st.xoff+=(tx-S.st.xoff)*.08;S.st.scale+=(ts-S.st.scale)*.08;S.st.yoff+=((m()&&home?-1.5:0)-S.st.yoff)*.08;S.update(window.__T??(performance.now()-t0)/1000);requestAnimationFrame(loop)})();
 setTimeout(()=>document.getElementById('intro').classList.add('off'),800);
 </script></body></html>
