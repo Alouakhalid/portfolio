@@ -69,12 +69,12 @@
         <nav class="hidden lg:flex items-center gap-2.5 text-xs font-mono whitespace-nowrap">
           <a href="#overview" data-i18n="nav_home" class="text-gray-300 hover:text-cyan-400 transition-colors">Overview</a>
           <a href="#models-section" data-i18n="nav_models" class="text-gray-300 hover:text-cyan-400 transition-colors">Models</a>
-          <a href="#demos-section" data-i18n="nav_demos" class="text-gray-300 hover:text-cyan-400 transition-colors">Demos</a>
-          <a href="#games-section" data-i18n="nav_games" class="text-gray-300 hover:text-cyan-400 transition-colors">Games</a>
-          <a href="#terminal-section" class="text-gray-300 hover:text-cyan-400 transition-colors">Terminal</a>
           <a href="#projects-section" data-i18n="nav_projects" class="text-gray-300 hover:text-cyan-400 transition-colors">Projects</a>
           <a href="#experience-section" data-i18n="nav_experience" class="text-gray-300 hover:text-cyan-400 transition-colors">Experience</a>
           <a href="#skills-section" data-i18n="nav_skills" class="text-gray-300 hover:text-cyan-400 transition-colors">Skills</a>
+          <a href="#demos-section" data-i18n="nav_demos" class="text-gray-300 hover:text-cyan-400 transition-colors">Demos</a>
+          <a href="#games-section" data-i18n="nav_games" class="text-gray-300 hover:text-cyan-400 transition-colors">Games</a>
+          <a href="#terminal-section" class="text-gray-300 hover:text-cyan-400 transition-colors">Terminal</a>
         </nav>
 
         <!-- Right HUD Utilities -->
@@ -146,12 +146,12 @@
         <nav class="mt-4 space-y-1">
           <a href="#overview" class="mobile-nav-link"><i data-lucide="home" class="w-4 h-4 text-cyan-400"></i><span data-i18n="nav_home">Overview</span></a>
           <a href="#models-section" class="mobile-nav-link"><i data-lucide="layers" class="w-4 h-4 text-cyan-400"></i><span data-i18n="nav_models">HF Models</span></a>
-          <a href="#demos-section" class="mobile-nav-link"><i data-lucide="zap" class="w-4 h-4 text-emerald-400"></i><span data-i18n="nav_demos">AI Playground</span></a>
-          <a href="#games-section" class="mobile-nav-link"><i data-lucide="gamepad-2" class="w-4 h-4 text-purple-400"></i><span data-i18n="nav_games">Neural Arcade</span></a>
-          <a href="#terminal-section" class="mobile-nav-link"><i data-lucide="terminal" class="w-4 h-4 text-emerald-400"></i><span>CLI Terminal</span></a>
           <a href="#projects-section" class="mobile-nav-link"><i data-lucide="code" class="w-4 h-4 text-amber-400"></i><span data-i18n="nav_projects">Projects</span></a>
           <a href="#experience-section" class="mobile-nav-link"><i data-lucide="briefcase" class="w-4 h-4 text-cyan-400"></i><span data-i18n="nav_experience">Timeline</span></a>
           <a href="#skills-section" class="mobile-nav-link"><i data-lucide="cpu" class="w-4 h-4 text-purple-400"></i><span data-i18n="nav_skills">Skills & Certs</span></a>
+          <a href="#demos-section" class="mobile-nav-link"><i data-lucide="zap" class="w-4 h-4 text-emerald-400"></i><span data-i18n="nav_demos">AI Playground</span></a>
+          <a href="#games-section" class="mobile-nav-link"><i data-lucide="gamepad-2" class="w-4 h-4 text-purple-400"></i><span data-i18n="nav_games">Neural Arcade</span></a>
+          <a href="#terminal-section" class="mobile-nav-link"><i data-lucide="terminal" class="w-4 h-4 text-emerald-400"></i><span>CLI Terminal</span></a>
           <a href="#contact-section" class="mobile-nav-link"><i data-lucide="mail" class="w-4 h-4 text-pink-400"></i><span data-i18n="nav_contact">Contact</span></a>
         </nav>
       </div>
@@ -297,6 +297,226 @@
         <div class="cyber-card p-4 text-center hud-bracket">
           <div class="text-3xl font-extrabold font-mono text-amber-400" dir="ltr">+15%</div>
           <div class="text-xs text-gray-400 mt-1 font-mono" data-i18n="stats_precision">Robotic Precision Gain</div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         HUGGING FACE MODEL HUB
+         ====================================================================== -->
+    <section id="models-section" class="py-16 px-4 sm:px-8 border-t border-gray-800/80 bg-gray-950/30">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
+              <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+              OPEN-SOURCE DEEP LEARNING REPOSITORY
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_models_title">
+              HUGGING FACE MODEL HUB
+            </h2>
+            <p class="text-sm text-gray-400 mt-1" data-i18n="section_models_subtitle">
+              Production NLP, OCR Transformer Architectures & Specialized LLMs
+            </p>
+          </div>
+          
+          <a href="https://huggingface.co/Ali0044" target="_blank" rel="noopener noreferrer" class="btn-neon text-xs self-start md:self-auto">
+            VISIT HUGGING FACE PROFILE (Ali0044) →
+          </a>
+        </div>
+
+        <!-- Dynamic Model Cards Grid -->
+        <div id="hf-models-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         GITHUB PROJECTS & RESEARCH
+         ====================================================================== -->
+    <section id="projects-section" class="py-16 px-4 sm:px-8">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-950/40 border border-purple-500/30 text-purple-400 text-xs font-mono mb-2">
+              <i data-lucide="code" class="w-3.5 h-3.5"></i>
+              ALGORITHMS & REPOSITORIES
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_projects_title">
+              GITHUB REPOSITORIES & PAPERS
+            </h2>
+            <p class="text-sm text-gray-400 mt-1" data-i18n="section_projects_subtitle">
+              Open-source deep learning pipelines, agent orchestration, and mechatronic control
+            </p>
+          </div>
+
+          <a href="https://github.com/Alouakhalid" target="_blank" rel="noopener noreferrer" class="btn-neon-violet text-xs self-start md:self-auto">
+            VISIT GITHUB (@Alouakhalid) →
+          </a>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap items-center gap-2 mb-8">
+          <button class="tab-pill project-filter-btn active" data-category="all">ALL PROJECTS</button>
+          <button class="tab-pill project-filter-btn" data-category="robotics">ROBOTICS & MECHATRONICS</button>
+          <button class="tab-pill project-filter-btn" data-category="cv">COMPUTER VISION</button>
+          <button class="tab-pill project-filter-btn" data-category="nlp">NLP & AGENTS</button>
+          <button class="tab-pill project-filter-btn" data-category="rl">REINFORCEMENT LEARNING</button>
+          <button class="tab-pill project-filter-btn" data-category="algorithms">ECPC ALGORITHMS</button>
+        </div>
+
+        <!-- Dynamic Projects Grid -->
+        <div id="github-projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         EXPERIENCE & EDUCATION TIMELINE
+         ====================================================================== -->
+    <section id="experience-section" class="py-16 px-4 sm:px-8 border-t border-gray-800/80 bg-gray-950/30">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
+            <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
+            CAREER & RESEARCH PATH
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_experience_title">
+            WORK EXPERIENCE & EDUCATION
+          </h2>
+          <p class="text-sm text-gray-400 mt-2" data-i18n="section_experience_subtitle">
+            Production AI engineering, corporate training, research internships & E-JUST mechatronics
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+          
+          <!-- Left: Work Experience Timeline -->
+          <div class="lg:col-span-7">
+            <h3 class="text-lg font-mono font-bold text-cyan-400 mb-6 flex items-center gap-2">
+              <i data-lucide="terminal" class="w-4 h-4"></i>
+              PRODUCTION & INTERNSHIP EXPERIENCE
+            </h3>
+            <div id="experience-timeline" class="space-y-4"></div>
+          </div>
+
+          <!-- Right: Education & Certifications -->
+          <div class="lg:col-span-5 space-y-8">
+            <div>
+              <h3 class="text-lg font-mono font-bold text-purple-400 mb-6 flex items-center gap-2">
+                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
+                ACADEMIC FORMATION
+              </h3>
+              <div id="education-container"></div>
+            </div>
+
+            <div>
+              <h3 class="text-lg font-mono font-bold text-emerald-400 mb-4 flex items-center gap-2">
+                <i data-lucide="award" class="w-4 h-4"></i>
+                GLOBAL CERTIFICATIONS
+              </h3>
+              <div id="certs-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         SKILLS MATRIX
+         ====================================================================== -->
+    <section id="skills-section" class="py-16 px-4 sm:px-8">
+      <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center max-w-3xl mx-auto mb-12">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
+            <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+            COMPETENCY RADAR
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_skills_title">
+            SKILLS & CERTIFICATIONS
+          </h2>
+          <p class="text-sm text-gray-400 mt-2" data-i18n="section_skills_subtitle">
+            Specialized frameworks, verified certifications, and core research competencies
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          
+          <!-- Machine Learning -->
+          <div class="cyber-card p-5 hud-bracket">
+            <div class="text-sm font-mono font-bold text-cyan-400 mb-3 flex items-center gap-2">
+              <i data-lucide="brain" class="w-4 h-4"></i>
+              MACHINE LEARNING
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Python</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">PyTorch</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">TensorFlow</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Scikit-Learn</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Deep Learning</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Reinforcement Learning</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Hugging Face</span>
+            </div>
+          </div>
+
+          <!-- NLP -->
+          <div class="cyber-card p-5 hud-bracket">
+            <div class="text-sm font-mono font-bold text-purple-400 mb-3 flex items-center gap-2">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              NATURAL LANGUAGE
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Transformers</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">BERT & GPT</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">TrOCR</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Arabic OCR</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Seq2Seq</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Sentiment Analysis</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">LangChain / Agents</span>
+            </div>
+          </div>
+
+          <!-- Computer Vision -->
+          <div class="cyber-card p-5 hud-bracket">
+            <div class="text-sm font-mono font-bold text-emerald-400 mb-3 flex items-center gap-2">
+              <i data-lucide="eye" class="w-4 h-4"></i>
+              COMPUTER VISION
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">CNNs</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Vision Transformers (ViT)</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">YOLO</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Diffusion Models</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">OpenCV</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Real-Time Processing</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Object Detection</span>
+            </div>
+          </div>
+
+          <!-- Robotics & Mechatronics -->
+          <div class="cyber-card p-5 hud-bracket">
+            <div class="text-sm font-mono font-bold text-amber-400 mb-3 flex items-center gap-2">
+              <i data-lucide="bot" class="w-4 h-4"></i>
+              ROBOTICS & MECHATRONICS
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">C++ Programming</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Inverse Kinematics</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Cubic Spline Trajectory</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">ROS</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Mechatronics Control</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">AWS Cloud</span>
+              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Git / Linux</span>
+            </div>
+          </div>
+
         </div>
 
       </div>
@@ -892,226 +1112,6 @@
             <button class="terminal-quick-cmd px-2 py-0.5 rounded bg-gray-900 border border-gray-700/60 hover:border-cyan-400 text-cyan-300 transition-colors cursor-pointer" data-cmd="matrix">matrix</button>
             <button class="terminal-quick-cmd px-2 py-0.5 rounded bg-gray-900 border border-gray-700/60 hover:border-cyan-400 text-red-400 transition-colors cursor-pointer" data-cmd="clear">clear</button>
           </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         HUGGING FACE MODEL HUB
-         ====================================================================== -->
-    <section id="models-section" class="py-16 px-4 sm:px-8 border-t border-gray-800/80 bg-gray-950/30">
-      <div class="max-w-7xl mx-auto">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
-              <i data-lucide="layers" class="w-3.5 h-3.5"></i>
-              OPEN-SOURCE DEEP LEARNING REPOSITORY
-            </div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_models_title">
-              HUGGING FACE MODEL HUB
-            </h2>
-            <p class="text-sm text-gray-400 mt-1" data-i18n="section_models_subtitle">
-              Production NLP, OCR Transformer Architectures & Specialized LLMs
-            </p>
-          </div>
-          
-          <a href="https://huggingface.co/Ali0044" target="_blank" rel="noopener noreferrer" class="btn-neon text-xs self-start md:self-auto">
-            VISIT HUGGING FACE PROFILE (Ali0044) →
-          </a>
-        </div>
-
-        <!-- Dynamic Model Cards Grid -->
-        <div id="hf-models-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         GITHUB PROJECTS & RESEARCH
-         ====================================================================== -->
-    <section id="projects-section" class="py-16 px-4 sm:px-8">
-      <div class="max-w-7xl mx-auto">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-purple-950/40 border border-purple-500/30 text-purple-400 text-xs font-mono mb-2">
-              <i data-lucide="code" class="w-3.5 h-3.5"></i>
-              ALGORITHMS & REPOSITORIES
-            </div>
-            <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_projects_title">
-              GITHUB REPOSITORIES & PAPERS
-            </h2>
-            <p class="text-sm text-gray-400 mt-1" data-i18n="section_projects_subtitle">
-              Open-source deep learning pipelines, agent orchestration, and mechatronic control
-            </p>
-          </div>
-
-          <a href="https://github.com/Alouakhalid" target="_blank" rel="noopener noreferrer" class="btn-neon-violet text-xs self-start md:self-auto">
-            VISIT GITHUB (@Alouakhalid) →
-          </a>
-        </div>
-
-        <!-- Filter Buttons -->
-        <div class="flex flex-wrap items-center gap-2 mb-8">
-          <button class="tab-pill project-filter-btn active" data-category="all">ALL PROJECTS</button>
-          <button class="tab-pill project-filter-btn" data-category="robotics">ROBOTICS & MECHATRONICS</button>
-          <button class="tab-pill project-filter-btn" data-category="cv">COMPUTER VISION</button>
-          <button class="tab-pill project-filter-btn" data-category="nlp">NLP & AGENTS</button>
-          <button class="tab-pill project-filter-btn" data-category="rl">REINFORCEMENT LEARNING</button>
-          <button class="tab-pill project-filter-btn" data-category="algorithms">ECPC ALGORITHMS</button>
-        </div>
-
-        <!-- Dynamic Projects Grid -->
-        <div id="github-projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         EXPERIENCE & EDUCATION TIMELINE
-         ====================================================================== -->
-    <section id="experience-section" class="py-16 px-4 sm:px-8 border-t border-gray-800/80 bg-gray-950/30">
-      <div class="max-w-7xl mx-auto">
-        
-        <div class="text-center max-w-3xl mx-auto mb-12">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
-            <i data-lucide="briefcase" class="w-3.5 h-3.5"></i>
-            CAREER & RESEARCH PATH
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_experience_title">
-            WORK EXPERIENCE & EDUCATION
-          </h2>
-          <p class="text-sm text-gray-400 mt-2" data-i18n="section_experience_subtitle">
-            Production AI engineering, corporate training, research internships & E-JUST mechatronics
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          
-          <!-- Left: Work Experience Timeline -->
-          <div class="lg:col-span-7">
-            <h3 class="text-lg font-mono font-bold text-cyan-400 mb-6 flex items-center gap-2">
-              <i data-lucide="terminal" class="w-4 h-4"></i>
-              PRODUCTION & INTERNSHIP EXPERIENCE
-            </h3>
-            <div id="experience-timeline" class="space-y-4"></div>
-          </div>
-
-          <!-- Right: Education & Certifications -->
-          <div class="lg:col-span-5 space-y-8">
-            <div>
-              <h3 class="text-lg font-mono font-bold text-purple-400 mb-6 flex items-center gap-2">
-                <i data-lucide="graduation-cap" class="w-4 h-4"></i>
-                ACADEMIC FORMATION
-              </h3>
-              <div id="education-container"></div>
-            </div>
-
-            <div>
-              <h3 class="text-lg font-mono font-bold text-emerald-400 mb-4 flex items-center gap-2">
-                <i data-lucide="award" class="w-4 h-4"></i>
-                GLOBAL CERTIFICATIONS
-              </h3>
-              <div id="certs-container" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         SKILLS MATRIX
-         ====================================================================== -->
-    <section id="skills-section" class="py-16 px-4 sm:px-8">
-      <div class="max-w-7xl mx-auto">
-        
-        <div class="text-center max-w-3xl mx-auto mb-12">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-cyan-950/40 border border-cyan-500/30 text-cyan-400 text-xs font-mono mb-2">
-            <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
-            COMPETENCY RADAR
-          </div>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-white" data-i18n="section_skills_title">
-            SKILLS & CERTIFICATIONS
-          </h2>
-          <p class="text-sm text-gray-400 mt-2" data-i18n="section_skills_subtitle">
-            Specialized frameworks, verified certifications, and core research competencies
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Machine Learning -->
-          <div class="cyber-card p-5 hud-bracket">
-            <div class="text-sm font-mono font-bold text-cyan-400 mb-3 flex items-center gap-2">
-              <i data-lucide="brain" class="w-4 h-4"></i>
-              MACHINE LEARNING
-            </div>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Python</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">PyTorch</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">TensorFlow</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Scikit-Learn</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Deep Learning</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Reinforcement Learning</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Hugging Face</span>
-            </div>
-          </div>
-
-          <!-- NLP -->
-          <div class="cyber-card p-5 hud-bracket">
-            <div class="text-sm font-mono font-bold text-purple-400 mb-3 flex items-center gap-2">
-              <i data-lucide="message-square" class="w-4 h-4"></i>
-              NATURAL LANGUAGE
-            </div>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Transformers</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">BERT & GPT</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">TrOCR</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Arabic OCR</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Seq2Seq</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Sentiment Analysis</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">LangChain / Agents</span>
-            </div>
-          </div>
-
-          <!-- Computer Vision -->
-          <div class="cyber-card p-5 hud-bracket">
-            <div class="text-sm font-mono font-bold text-emerald-400 mb-3 flex items-center gap-2">
-              <i data-lucide="eye" class="w-4 h-4"></i>
-              COMPUTER VISION
-            </div>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">CNNs</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Vision Transformers (ViT)</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">YOLO</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Diffusion Models</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">OpenCV</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Real-Time Processing</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Object Detection</span>
-            </div>
-          </div>
-
-          <!-- Robotics & Mechatronics -->
-          <div class="cyber-card p-5 hud-bracket">
-            <div class="text-sm font-mono font-bold text-amber-400 mb-3 flex items-center gap-2">
-              <i data-lucide="bot" class="w-4 h-4"></i>
-              ROBOTICS & MECHATRONICS
-            </div>
-            <div class="flex flex-wrap gap-1.5">
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">C++ Programming</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Inverse Kinematics</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Cubic Spline Trajectory</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">ROS</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Mechatronics Control</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">AWS Cloud</span>
-              <span class="px-2 py-1 rounded text-xs font-mono bg-gray-900 border border-gray-800 text-gray-200">Git / Linux</span>
-            </div>
-          </div>
-
         </div>
 
       </div>
