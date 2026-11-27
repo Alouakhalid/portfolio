@@ -55,7 +55,9 @@ addEventListener('pointerdown',e=>{if(e.target.closest('.menu,.panel,.hud,.sw,.b
 addEventListener('keydown',e=>{idleAt=performance.now();if(e.key==='Escape')goHome();if(e.key==='ArrowDown'||e.key==='s')open((cur+1)%5);if(e.key==='ArrowUp'||e.key==='w')open((cur+4)%5)});
 window.__open=open;window.__S=S;window.__say=say;window.__home=goHome;window.__LI=()=>[...menu.children];window.__click=robotClick;document.body.classList.add('home');panel.innerHTML='';panel.classList.remove('in');
 
-const TL=[];let tourOn=false,tourI=0,tourAt=0;
+const TL=[];let tourOn=false,tourI=0,tourAt=0,tourAudio=null;
+const TAUDIO=[['00-intro.mp3'],['01-about.mp3'],['02-skills.mp3'],['03-qalamnet.mp3','04-aegistrace.mp3','05-aidmesh.mp3','06-pathplanning.mp3'],['07-promptwars.mp3','08-aidmesh-score.mp3'],['09-contact.mp3']];
+function stopTourAudio(){if(tourAudio){try{tourAudio.pause()}catch(e){}tourAudio=null}}
 const STEPS=[
  {i:-1,l:["Welcome! I'm Ali's web-slinger. Hang on, I'll swing you through his world!"],d:4.5},
  {i:0,l:["About: final-year Mechatronics at E-JUST, building AI that reads Arabic."],d:4.5},
@@ -64,14 +66,23 @@ const STEPS=[
  {i:3,l:["Achievements: shortlisted for the PromptWars x AI Vibeathon finale!","AidMesh also scored 95.92 on Hack2skill."],d:3.6},
  {i:4,l:["Contact: Ali is open to AI and robotics roles. Say hi!"],d:4.5}];
 function tourStep(){const st=STEPS[tourI];if(!st){tourStop(true);return}
- S.swing();S.setLead(tourI%2);if(st.i<0)goHome();else open(st.i,true);S.mood('happy',2);
- let k=0;const sub=()=>{if(!tourOn)return;say(st.l[k],st.d*1000);if(st.card){document.querySelectorAll('.pc').forEach((c,j)=>c.classList.toggle('hl',j===k));S.point(-1)}k++;if(k<st.l.length)TL.push({at:tourNow()+st.d,fn:sub})};
- TL.push({at:tourNow()+.9,fn:sub});tourAt=tourNow()+.9+st.d*st.l.length+.4;}
+ stopTourAudio();S.swing();S.setLead(tourI%2);if(st.i<0)goHome();else open(st.i,true);S.mood('happy',2);
+ let k=0;const files=TAUDIO[tourI]||[];
+ const sub=()=>{if(!tourOn)return;
+  const f=files[k];say(st.l[k],f?40000:st.d*1000);if(st.card){document.querySelectorAll('.pc').forEach((c,j)=>c.classList.toggle('hl',j===k));S.point(-1)}
+  let done=false;
+  const next=(d)=>{if(!tourOn)return;k++;TL.push({at:tourNow()+d,fn:k<st.l.length?sub:()=>{tourI++;tourStep()}})};
+  if(f){const a=new Audio('assets/tour/'+f);a.preload='auto';tourAudio=a;window.__tourA=a;
+   a.onended=()=>{if(done)return;done=true;next(.35)};
+   a.onerror=()=>{if(done)return;done=true;next(st.d)};
+   const p=a.play();if(p&&p.catch)p.catch(()=>{if(!done){done=true;next(st.d)}});
+  }else next(st.d)};
+ TL.push({at:tourNow()+.9,fn:sub});tourAt=tourNow()+.9+st.d*st.l.length+40;}
 const tourNow=()=>window.__T??(performance.now()/1000);
-function tourStart(){tourOn=true;tourI=0;TL.length=0;document.body.classList.add('touring');tgo.hidden=true;tskip.hidden=false;tmenu.hidden=false;tourStep()}
-function tourStop(done){tourOn=false;TL.length=0;document.body.classList.remove('touring');tgo.hidden=false;tskip.hidden=true;tmenu.hidden=true;document.querySelectorAll('.pc').forEach(c=>c.classList.remove('hl'));if(done){goHome();say("Tour done! Use the menu any time, or hit TOUR to replay.",4500)}}
-function tourTick(){if(!tourOn)return;const n=tourNow();for(let j=TL.length-1;j>=0;j--)if(TL[j].at<=n){const f=TL.splice(j,1)[0];f.fn()}if(tourOn&&n>=tourAt){tourI++;tourStep()}}
-thero.textContent='ROBOT';thero.onclick=()=>{location.href=location.pathname+(/hero=robot/.test(location.search)?'':'?hero=robot')};if(/hero=robot/.test(location.search))thero.textContent='HEROES';tgo.onclick=tourStart;tskip.onclick=()=>{TL.length=0;tourI++;tourStep()};tmenu.onclick=()=>{tourStop(false);goHome();say("Normal menu is yours!",2500)};
+function tourStart(){window.__greeted=1;tourOn=true;tourI=0;TL.length=0;document.body.classList.add('touring');tgo.hidden=true;tskip.hidden=false;tmenu.hidden=false;tourStep()}
+function tourStop(done){tourOn=false;TL.length=0;stopTourAudio();document.body.classList.remove('touring');tgo.hidden=false;tskip.hidden=true;tmenu.hidden=true;document.querySelectorAll('.pc').forEach(c=>c.classList.remove('hl'));if(done){goHome();say("Tour done! Use the menu any time, or hit TOUR to replay.",4500)}}
+function tourTick(){if(!tourOn)return;const n=tourNow();for(let j=TL.length-1;j>=0;j--)if(TL[j].at<=n){const f=TL.splice(j,1)[0];f.fn()}if(tourOn&&n>=tourAt&&TL.length===0){tourI++;tourStep()}}
+thero.textContent='ROBOT';thero.onclick=()=>{location.href=location.pathname+(/hero=robot/.test(location.search)?'':'?hero=robot')};if(/hero=robot/.test(location.search))thero.textContent='HEROES';tgo.onclick=tourStart;tskip.onclick=()=>{TL.length=0;stopTourAudio();tourI++;tourStep()};tmenu.onclick=()=>{tourStop(false);goHome();say("Normal menu is yours!",2500)};
 window.__tour=tourStart;
 const m=()=>innerWidth<800;
 addEventListener('resize',()=>S.resize(innerWidth,innerHeight));
